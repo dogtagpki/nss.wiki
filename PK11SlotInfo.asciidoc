@@ -96,13 +96,23 @@ typedef struct PK11SlotInfoStr PK11SlotInfo;          /* defined in secmodti.h *
 = Getting Slot Name =
 
 ----
-PK11SlotInfo *slot = ...;
+PK11SlotInfo *slot;
 char *slot_name = PK11_GetSlotName(slot);
 ----
 
 = Getting Token Name =
 
 ----
-PK11SlotInfo *slot = ...;
+PK11SlotInfo *slot;
 char *token_name = PK11_GetTokenName(slot);
+----
+
+= Importing Certificate =
+
+----
+PK11SlotInfo *slot;
+CERTCertificate *cert;
+char *nickname;
+SECStatus rv;
+rv = PK11_ImportCert(slot, cert, CK_INVALID_HANDLE, nickname, PR_FALSE);
 ----
