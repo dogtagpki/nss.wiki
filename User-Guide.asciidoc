@@ -3,3 +3,4 @@
 * link:Exporting-Certificate[Exporting Certificate]
 * link:Importing-Certificate[Importing Certificate]
 * link:Modifying-Certificate[Modifying Certificate]
+* link:Deleting-Certificate[Deleting Certificate]
