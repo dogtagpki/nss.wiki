@@ -2,6 +2,7 @@
 * link:Listing-Certificates[Listing Certificates]
 * link:Exporting-Certificate[Exporting Certificate]
 * link:Importing-Certificate[Importing Certificate]
+* link:Decoding-Certificate[Decoding Certificate]
 * link:Modifying-Certificate[Modifying Certificate]
 * link:Deleting-Certificate[Deleting Certificate]
 * link:Listing-Keys[Listing Keys]
