@@ -1,0 +1,5 @@
+To import certificates and keys from a PKCS #12 file:
+
+----
+$ pk12util -d nssdb -k password.internal -i input.p12 -w input.password
+----
