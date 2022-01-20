@@ -1,0 +1,11 @@
+To validate a certificate in internal token:
+
+----
+$ certutil -O -d nssdb -n testcert
+----
+
+To validate a certificate in HSM:
+
+----
+$ certutil -O -d nssdb -h HSM -f password.txt -n HSM:testcert
+----
