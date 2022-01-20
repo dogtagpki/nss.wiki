@@ -1,1 +1,2 @@
 * link:Creating-NSS-Database[Creating NSS Database]
+* link:Listing-Certificates[Listing Certificates]
