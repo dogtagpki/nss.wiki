@@ -5,5 +5,6 @@
 * link:Modifying-Certificate[Modifying Certificate]
 * link:Deleting-Certificate[Deleting Certificate]
 * link:Listing-Keys[Listing Keys]
+* link:Deleting-Key[Deleting Key]
 * link:Exporting-PKCS12-File[Exporting PKCS12 File]
 * link:Importing-PKCS12-File[Importing PKCS12 File]
