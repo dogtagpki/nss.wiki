@@ -1,0 +1,5 @@
+To export a single certificate:
+
+----
+$ pk12util -d nssdb -k password.internal -n nickname -o output.p12 -w output.password
+----
