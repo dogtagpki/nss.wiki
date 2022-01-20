@@ -2,3 +2,4 @@
 * link:Listing-Certificates[Listing Certificates]
 * link:Exporting-Certificate[Exporting Certificate]
 * link:Importing-Certificate[Importing Certificate]
+* link:Modifying-Certificate[Modifying Certificate]
