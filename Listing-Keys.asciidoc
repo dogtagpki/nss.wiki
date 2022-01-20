@@ -1,0 +1,11 @@
+To listing keys in internal token:
+
+----
+$ certutil -K -d nssdb -f password.internal
+----
+
+To listing keys in HSM:
+
+----
+$ certutil -K -d nssdb -h HSM -f password.HSM
+----
