@@ -1,0 +1,5 @@
+To decode a certificate:
+
+----
+$ certutil -L -d nssdb -n testcert -r | dumpasn1
+----
