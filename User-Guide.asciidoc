@@ -4,5 +4,5 @@
 * link:Importing-Certificate[Importing Certificate]
 * link:Modifying-Certificate[Modifying Certificate]
 * link:Deleting-Certificate[Deleting Certificate]
-* link:Exporting-PKCS12-File[Exporting PKCS12 File]
-* link:Importing-PKCS12-File[Importing PKCS12 File]
+* link:Exporting-Certificate-into-PKCS12-File[Exporting Certificate into PKCS12 File]
+* link:Importing-Certificates-from-PKCS12-File[Importing Certificates from PKCS12 File]
