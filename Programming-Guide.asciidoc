@@ -1,1 +1,2 @@
 * link:PK11SlotInfo[PK11SlotInfo]
+* link:PK11SymKey[PK11SymKey]
