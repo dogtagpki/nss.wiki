@@ -27,10 +27,32 @@ struct PK11SymKeyStr {
 typedef struct PK11SymKeyStr PK11SymKey;              /* defined in secmodti.h */
 ----
 
+= Creating Symmetric Key =
+
+----
+PK11SlotInfo *slot;
+CK_MECHANISM_TYPE mech;
+jint strength;
+jint opFlags;
+PK11AttrFlags attrFlags;
+PK11SymKey *symmetricKey;
+
+symmetricKey = PK11_TokenKeyGenWithFlags(
+    slot,
+    mech,
+    NULL /*param*/,
+    strength/8 /*in bytes*/,
+    NULL /*keyid*/,
+    opFlags,
+    attrFlags,
+    NULL /*wincx*/);
+----
+
 = Getting Nickname =
 
 ----
 PK11SymKey *key;
 char *nickname;
+
 nickname = PK11_GetSymKeyNickname(key);
 ----
