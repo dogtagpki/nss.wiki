@@ -25,44 +25,6 @@ $ git commit -a -m "..."
 $ git format-patch -1
 ----
 
-= Getting dist-git Source =
+= See Also =
 
-----
-$ fedpkg clone nss
-$ cd nss
-$ git checkout f35
-----
-
-= Updating Spec File =
-
-Move the patch into the dist-git folder.
-
-Increment the `Release:` in `nss.spec`, for example:
-
-----
-Release:          %{nss_release}.1%{?dist}
-----
-
-Add the patch file into `nss.spec`:
-
-----
-Patch<n>:          <patch file>
-----
-
-= Committing dist-git Changes =
-
-----
-$ git commit -a -m "..."
-----
-
-= Creating Local Build =
-
-----
-$ fedpkg local
-----
-
-= Creating COPR Build =
-
-----
-$ fedpkg copr-build <repo>
-----
+* link:Fedora-Packaging-Guide[Fedora Packaging Guide]
