@@ -31,7 +31,7 @@ $ git commit -a -m "..."
 = Creating Local Build =
 
 ----
-$ fedpkg local
+$ fedpkg local --without tests
 ----
 
 = Creating COPR Build =
