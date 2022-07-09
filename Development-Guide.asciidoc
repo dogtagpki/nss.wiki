@@ -60,3 +60,9 @@ $ git commit -a -m "..."
 ----
 $ fedpkg local
 ----
+
+= Creating COPR Build =
+
+----
+$ fedpkg copr-build <repo>
+----
