@@ -26,3 +26,11 @@ struct PK11SymKeyStr {
 };
 typedef struct PK11SymKeyStr PK11SymKey;              /* defined in secmodti.h */
 ----
+
+= Getting Nickname =
+
+----
+PK11SymKey *key;
+char *nickname;
+nickname = PK11_GetSymKeyNickname(key);
+----
