@@ -2,7 +2,7 @@
 
 ----
 $ rpm -qa nss
-nss-3.75.0-1.1.fc35.x86_64
+nss-3.75.0-1.fc35.x86_64
 ----
 
 = Getting Upstream Source =
