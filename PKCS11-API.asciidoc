@@ -1,0 +1,6 @@
+= Methods =
+
+* SECStatus PK11_DestroyObject(PK11SlotInfo *slot, CK_OBJECT_HANDLE object)
+* SECStatus PK11_DestroyTokenObject(PK11SlotInfo *slot, CK_OBJECT_HANDLE object)
+* SECStatus PK11_DestroyGenericObject(PK11GenericObject *object)
+* SECStatus PK11_DestroyGenericObjects(PK11GenericObject *objects)
