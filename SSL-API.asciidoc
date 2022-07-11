@@ -142,3 +142,38 @@ See also link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/SSL_
 = SSL Alert Callback =
 
 See link:SSL-Alert-Callback[SSL Alert Callback].
+
+= Bad Certificate Handler =
+
+Prepare a callback function:
+
+----
+SECStatus badCertHandler(void *arg, PRFileDec *fd) {
+    return SECFailure;
+}
+----
+
+To register the callback function:
+
+----
+SECStatus status = SSL_BadCertHook(fd, badCertHandler, socket);
+----
+
+See also link:http://www-archive.mozilla.org/projects/security/pki/nss/ref/ssl/sslfnc.html#1088928[SSL_BadCertHook].
+
+= Handshake Callback =
+
+Prepare a callback function:
+
+----
+void handshakeCallback(PRFileDesc *fd, void *arg) {
+}
+----
+
+To register the callback function:
+
+----
+status = SSL_HandshakeCallback(fd, handshakeCallback, socket);
+----
+
+See also link:http://www-archive.mozilla.org/projects/security/pki/nss/ref/ssl/sslfnc.html#1112702[SSL_HandshakeCallback].
