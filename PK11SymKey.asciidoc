@@ -57,3 +57,7 @@ char *nickname;
 
 nickname = PK11_GetSymKeyNickname(key);
 ----
+
+= Methods =
+
+* PK11SymKey* PK11_ListFixedKeysInSlot(PK11SlotInfo *slot, char *nickname, void *wincx)
