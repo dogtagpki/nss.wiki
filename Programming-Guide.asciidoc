@@ -1,4 +1,4 @@
-* link:SECItemType[SECItemType]
+* link:SECItem[SECItem]
 * link:PK11SlotInfo[PK11SlotInfo]
 * link:PK11SymKey[PK11SymKey]
 * link:SECKEYPrivateKey[SECKEYPrivateKey]
