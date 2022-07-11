@@ -123,3 +123,22 @@ See also:
 * link:https://github.com/nss-dev/nss/blob/master/lib/pk11wrap/pk11cert.c#L2402[PK11_ImportCertForKeyToSlot(PK11SlotInfo *slot, CERTCertificate *cert, char *nickname, PRBool addCertUsage, void *wincx)]
 * link:https://github.com/nss-dev/nss/blob/master/lib/pk11wrap/pk11cert.c#L1350[PK11_ImportDERCertForKey(SECItem *derCert, char *nickname, void *wincx)]
 * link:https://github.com/nss-dev/nss/blob/master/lib/pk11wrap/pk11cert.c#L1329[PK11_ImportCertForKey(CERTCertificate *cert, const char *nickname, void *wincx)]
+
+= Changing Certificate Trust =
+
+To change certificate trust:
+
+----
+CERTCertDBHandle *handle = ...
+CERTCertificate *cert = ...
+char *flags = ...
+
+CERTCertTrust *trust = (CERTCertTrust *)PORT_ZAlloc(sizeof(CERTCertTrust));
+SECStatus rv = CERT_DecodeTrustString(trust, flags);
+rv = CERT_ChangeCertTrust(handle, cert, trust);
+----
+
+See also:
+
+* link:https://github.com/nss-dev/nss/blob/master/lib/certdb/stanpcertdb.c#L227[CERT_ChangeCertTrust(CERTCertDBHandle *handle, CERTCertificate *cert, CERTCertTrust *trust)]
+* link:https://github.com/nss-dev/nss/blob/master/lib/pki/pki3hack.c#L1088[STAN_ChangeCertTrust(CERTCertificate *cc, CERTCertTrust *trust)]
