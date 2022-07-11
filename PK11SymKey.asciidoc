@@ -24,6 +24,7 @@ struct PK11SymKeyStr {
                                 * this key */
     PK11FreeDataFunc freeFunc; /* function to free the user data */
 };
+
 typedef struct PK11SymKeyStr PK11SymKey;              /* defined in secmodti.h */
 ----
 
