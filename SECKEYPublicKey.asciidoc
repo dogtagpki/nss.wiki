@@ -1,3 +1,5 @@
+= Data Structure =
+
 ----
 struct SECKEYPublicKeyStr {
     PLArenaPool *arena;
@@ -16,3 +18,12 @@ struct SECKEYPublicKeyStr {
 
 typedef struct SECKEYPublicKeyStr SECKEYPublicKey;
 ----
+
+= Methods =
+
+* SECItem* PK11_MakeIDFromPubKey(SECItem *pubKeyData)
+* SECKEYPublicKey* SECKEY_ConvertToPublicKey(SECKEYPrivateKey *privateKey)
+* SECKEYPublicKey* CERT_ExtractPublicKey(CERTCertificate *cert)
+* SECKEYPublicKeyList* PK11_ListPublicKeysInSlot(PK11SlotInfo *slot, char *nickname)
+* void SECKEY_DestroyPublicKey(SECKEYPublicKey *publicKey)
+* SECKEY_DestroyPublicKeyList
