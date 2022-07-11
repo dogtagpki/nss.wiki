@@ -219,3 +219,4 @@ See also:
 = Methods =
 
 * SECKEYPublicKey* CERT_ExtractPublicKey(CERTCertificate *cert)
+* SECStatus PK11_DeleteTokenCertAndKey(CERTCertificate *cert, void *wincx)
