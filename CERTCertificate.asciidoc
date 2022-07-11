@@ -142,3 +142,76 @@ See also:
 
 * link:https://github.com/nss-dev/nss/blob/master/lib/certdb/stanpcertdb.c#L227[CERT_ChangeCertTrust(CERTCertDBHandle *handle, CERTCertificate *cert, CERTCertTrust *trust)]
 * link:https://github.com/nss-dev/nss/blob/master/lib/pki/pki3hack.c#L1088[STAN_ChangeCertTrust(CERTCertificate *cc, CERTCertTrust *trust)]
+
+= Validating Certificate =
+
+To validate a certificate:
+
+----
+rv = CERT_VerifyCertificate(handle, cert, checkSig, usage,
+    timeBoundary, pwdata, log, &usage);
+
+if ( log ) {
+    if ( log->head == NULL ) {
+        fprintf(stdout, "%s: certificate is valid\n", progName);
+        GEN_BREAK (SECSuccess)
+
+    } else {
+        char *name;
+        CERTVerifyLogNode *node;
+		
+        node = log->head;
+        while ( node ) {
+            if ( node->cert->nickname != NULL ) {
+                name = node->cert->nickname;
+            } else {
+                name = node->cert->subjectName;
+            }
+            fprintf(stderr, "%s : %s\n", name, 
+                SECU_Strerror(node->error));
+            CERT_DestroyCertificate(node->cert);
+            node = node->next;
+        }
+    }
+
+} else {
+
+    if (rv != SECSuccess) {
+        PRErrorCode perr = PORT_GetError();
+        fprintf(stdout, "%s: certificate is invalid: %s\n",
+            progName, SECU_Strerror(perr));
+            GEN_BREAK (SECFailure)
+    }
+
+    fprintf(stdout, "%s: certificate is valid\n", progName);
+    GEN_BREAK (SECSuccess)
+}
+----
+
+= OCSP =
+
+----
+CERT_DisableOCSPChecking(certdb);
+
+status = CERT_SetOCSPDefaultResponder(
+    certdb,
+    ocspResponderURL_string,
+    ocspResponderCertNickname_string
+);
+
+CERT_EnableOCSPDefaultResponder(certdb);
+
+CERT_EnableOCSPChecking(certdb);
+
+rv = CERT_OCSPCacheSettings(
+    ocsp_cache_size,
+    ocsp_min_cache_entry_duration,
+    ocsp_max_cache_entry_duration
+);
+
+rv = CERT_SetOCSPTimeout(ocsp_timeout);
+----
+
+See also:
+
+* link:https://hg.mozilla.org/mozilla-central/file/tip/security/nss/lib/certhigh/ocsp.c[security/nss/lib/certhigh/ocsp.c]
