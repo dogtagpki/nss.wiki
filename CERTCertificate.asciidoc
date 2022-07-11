@@ -215,3 +215,7 @@ rv = CERT_SetOCSPTimeout(ocsp_timeout);
 See also:
 
 * link:https://hg.mozilla.org/mozilla-central/file/tip/security/nss/lib/certhigh/ocsp.c[security/nss/lib/certhigh/ocsp.c]
+
+= Methods =
+
+* SECKEYPublicKey* CERT_ExtractPublicKey(CERTCertificate *cert)
