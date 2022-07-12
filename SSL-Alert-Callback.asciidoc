@@ -1,6 +1,6 @@
-= SSL Alert Callback =
+= Overview =
 
-Since version 3.30 (or 3.28 on RHEL) NSS provides a callback mechanism for alerts received and sent by SSL socket.
+Since version 3.30 on Fedora (or 3.28 on RHEL) NSS provides a callback mechanism for alerts received and sent by SSL socket.
 
 = Data Structure =
 
