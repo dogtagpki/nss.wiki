@@ -1,3 +1,4 @@
+* link:Symbols[Symbols]
 * link:SECItem[SECItem]
 * link:PK11SlotInfo[PK11SlotInfo]
 * link:Key-Management-API[Key Management API]
