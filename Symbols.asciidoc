@@ -1,0 +1,7 @@
+= Overview =
+
+NSS symbols are defined in link:https://github.com/nss-dev/nss/blob/master/lib/nss/nss.def[nss.def].
+
+= See Also =
+
+* http://info2html.sourceforge.net/cgi-bin/info2html-demo/info2html?(ld)VERSION
