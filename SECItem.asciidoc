@@ -1,3 +1,5 @@
+= Data Structure =
+
 ----
 typedef enum {
     siBuffer = 0,
@@ -27,6 +29,15 @@ struct SECItemStr {
 };
 ----
 
-See also:
+= Memory Management =
+
+----
+SECItem *item = SECITEM_AllocItem(NULL, NULL, len);
+SECITEM_FreeItem(item, PR_TRUE);
+----
+
+= See Also =
 
 * link:https://github.com/nss-dev/nss/blob/master/lib/util/seccomon.h[seccomon.h]
+* link:https://github.com/nss-dev/nss/blob/master/lib/util/secitem.c#L15[SECITEM_AllocItem(PLArenaPool *arena, SECItem *item, unsigned int len)]
+* link:https://github.com/nss-dev/nss/blob/master/lib/util/secitem.c#L313[SECITEM_FreeItem(SECItem *zap, PRBool freeit)]
