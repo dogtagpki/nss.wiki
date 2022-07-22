@@ -27,4 +27,5 @@ $ git format-patch -1
 
 = See Also =
 
+* link:Building-NSS[Building NSS]
 * link:Fedora-Packaging-Guide[Fedora Packaging Guide]
