@@ -1,0 +1,12 @@
+= Database Types =
+
+NSS supports two types of database:
+
+* dbm
+* sql
+
+The default type of the database can be specified in `NSS_DEFAULT_DB_TYPE` environment variable.
+
+= See Also =
+
+* link:https://fedoraproject.org/wiki/Changes/NSSDefaultFileFormatSql[Changes/NSSDefaultFileFormatSql]
