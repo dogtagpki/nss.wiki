@@ -1,3 +1,44 @@
+= Overview =
+
+NSS source code is stored Mercurial repository at https://hg.mozilla.org/projects/nss.
+
+A Git mirror is available at https://github.com/nss-dev/nss.
+
+= Prerequisites =
+
+----
+$ dnf install mercurial git-remote-hg
+$ dnf install nss-softokn-devel nss-util-devel sqlite-devel xmlto
+$ dnf install clang
+----
+
+= Getting Source Code =
+
+Create a `sandbox` folder:
+
+----
+$ mkdir sandbox
+$ cd sandbox
+----
+
+To checkout NSS source:
+
+----
+$ hg clone https://hg.mozilla.org/projects/nss
+----
+
+or
+
+----
+$ git clone hg::https://hg.mozilla.org/projects/nss
+----
+
+or
+
+----
+$ git clone https://github.com/nss-dev/nss.git
+----
+
 = Build Variables =
 
 `build.sh`:
