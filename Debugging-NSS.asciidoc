@@ -42,5 +42,5 @@ The log messages will be written into the specified log file.
 
 = See Also =
 
-* link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSPR/Reference/NSPR_LOG_MODULES[NSPR_LOG_MODULES]
-* link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSPR/Reference/NSPR_LOG_FILE[NSPR_LOG_FILE]
+* link:https://firefox-source-docs.mozilla.org/nspr/reference/nspr_log_modules.html[NSPR_LOG_MODULES]
+* link:https://firefox-source-docs.mozilla.org/nspr/reference/nspr_log_file.html[NSPR_LOG_FILE]
