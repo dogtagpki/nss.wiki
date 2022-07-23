@@ -31,3 +31,33 @@ endif
 OBJDIR_NAME_BASE = $(OS_TARGET)$(OS_RELEASE)$(CPU_TAG)$(OBJDIR_NAME_COMPILER)$(LIBC_TAG)$(IMPL_STRATEGY)$(OBJDIR_TAG)
 OBJDIR_NAME = $(OBJDIR_NAME_BASE).OBJ
 ----
+
+= Building NSS =
+
+To create normal NSPR and NSS build, go to the `nss` folder and execute the following: 
+
+----
+$ USE_64=1 make nss_build_all
+----
+
+It will build the binaries in `../dist` folder.
+
+To clean the system:
+
+----
+$ USE_64=1 make nss_clean_all
+----
+
+To run tests:
+
+----
+$ cd tests
+$ ./all.sh
+----
+
+To run specific tests:
+
+----
+$ cd tests/ssl_gtests
+$ ./ssl_gtests.sh
+----
