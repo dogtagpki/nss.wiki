@@ -1,32 +1,3 @@
-= Checking Current Version =
-
-----
-$ rpm -qa nss
-nss-3.75.0-1.fc35.x86_64
-----
-
-= Getting Upstream Source =
-
-----
-$ git clone https://github.com/dogtagpki/nss.git
-$ cd nss
-$ git checkout NSS_3_75_BRANCH
-----
-
-= Committing Upstream Changes =
-
-----
-$ git commit -a -m "..."
-----
-
-= Generating Patch File =
-
-----
-$ git format-patch -1
-----
-
-= See Also =
-
 * link:Building-NSS[Building NSS]
 * link:Fedora-Packaging-Guide[Fedora Packaging Guide]
 * link:NSPR-Development[NSPR Development]
