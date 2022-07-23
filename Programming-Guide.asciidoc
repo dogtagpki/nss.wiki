@@ -13,3 +13,4 @@
 * link:http://www-archive.mozilla.org/projects/security/pki/nss/ref/ssl/sslerr.html[NSS and SSL Error Codes]
 * link:http://www-archive.mozilla.org/projects/security/pki/nss/ref/ssl/sslfnc.html[SSL Functions]
 * link:https://github.com/nss-dev/nss[NSS Source Code]
+* link:https://firefox-source-docs.mozilla.org/nspr/[NSPR]
