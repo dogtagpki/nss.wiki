@@ -89,7 +89,9 @@ To clean the system:
 $ USE_64=1 make nss_clean_all
 ----
 
-To run tests:
+= Testing NSS =
+
+To run all tests:
 
 ----
 $ cd tests
