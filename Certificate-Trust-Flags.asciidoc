@@ -1,0 +1,37 @@
+= Certificate Trust Flags =
+
+|===
+| Flag | Attributes
+
+| C
+| TRUSTED_CA, VALID_CA
+
+| T
+| TRUSTED_CLIENT_CA, VALID_CA
+
+| c
+| VALID_CA
+
+| P
+| TRUSTED, TERMINAL_RECORD
+
+| p
+| TERMINAL_RECORD
+
+| u
+| USER
+
+| w
+| SEND_WARN
+
+| I
+| INVISIBLE_CA
+
+| G
+| GOVT_APPROVED_CA
+|===
+
+= See Also =
+
+* link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11Cert.java#L90[PK11Cert.encodeTrustFlags()]
+* link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11Cert.java#L128[PK11Cert.decodeTrustFlags()]
