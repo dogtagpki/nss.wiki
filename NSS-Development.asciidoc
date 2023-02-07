@@ -1,0 +1,13 @@
+= Formatting =
+
+----
+$ clang-format -i <filenames...>
+----
+
+= Debug Methods =
+
+----
+SSL_TRC();
+fprintf(stderr, message);
+----
+
