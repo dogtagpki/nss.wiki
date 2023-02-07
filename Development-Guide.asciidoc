@@ -1,15 +1,14 @@
 * link:Building-NSS[Building NSS]
 * link:NSS-Development[NSS Development]
 * link:NSPR-Development[NSPR Development]
+* link:NSS-Tests[NSS Tests]
 * link:Fedora-Packaging-Guide[Fedora Packaging Guide]
 * link:Debian-Packaging-Guide[Debian Packaging Guide]
-* link:NSS-Tests[NSS Tests]
 
 = See Also =
 
 * link:https://github.com/nss-dev/nss[NSS Source Code]
 * link:https://github.com/nss-dev/nss#building-nss-legacy-build-system[Building NSS (legacy build system)]
-* link:https://clang.llvm.org/docs/ClangFormat.html[clang-format]
 * link:https://www.mozilla.org/en-US/about/governance/policies/commit/[Becoming A Mozilla Committer]
 * link:https://www.mozilla.org/en-US/about/governance/policies/commit/access-policy/[Mozilla Commit Access Policy]
 * link:https://bugzilla.redhat.com/show_bug.cgi?id=1299040[Bug 1299040 - Enable ssl_gtests upstream test suite (fedora)]
