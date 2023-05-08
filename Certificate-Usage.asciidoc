@@ -80,4 +80,12 @@ typedef PRInt64 SECCertificateUsage;
 
 = cert_ComputeCertType() =
 
+The `cert_ComputeCertType()` can be used to compute the certificate type/usage of a certificate.
+
 See also link:https://github.com/nss-dev/nss/blob/master/lib/certdb/certdb.c#L485-L607[lib/certdb/certdb.c].
+
+= CERT_VerifyCertificate() =
+
+The `CERT_VerifyCertificate()` can be used to verify whether a certificate is valid, trusted, and has the required usages.
+
+See also https://github.com/nss-dev/nss/blob/master/lib/certhigh/certvfy.c#L1366-L1543[lib/certhigh/certvfy.c].
