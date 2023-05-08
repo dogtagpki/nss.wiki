@@ -8,7 +8,7 @@
 
 Any entries in this table greater than 0x80 will not be able to be encoded in an NSS Cert Type Extension, but can still be represented internally in the `nsCertType` field.
 
-Source: https://github.com/nss-dev/nss/blob/master/lib/certdb/certt.h
+See also link:https://github.com/nss-dev/nss/blob/master/lib/certdb/certt.h[lib/certdb/certt.h].
 
 = NS_CERT_TYPE =
 
@@ -77,3 +77,7 @@ typedef PRInt64 SECCertificateUsage;
 #define certificateUsageAnyCA (0x0800)
 #define certificateUsageIPsec (0x1000)
 ----
+
+= cert_ComputeCertType() =
+
+See also link:https://github.com/nss-dev/nss/blob/master/lib/certdb/certdb.c#L485-L607[lib/certdb/certdb.c].
