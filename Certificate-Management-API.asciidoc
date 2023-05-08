@@ -1,3 +1,4 @@
+* link:CERTCertificate[CERTCertificate]
 * link:Certificate-Trust-Flags[Certificate Trust Flags]
 * link:Certificate-Usage[Certificate Usage]
-* link:CERTCertificate[CERTCertificate]
+
