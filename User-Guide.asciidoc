@@ -1,6 +1,10 @@
-* link:NSS-Tools[NSS Tools]
+= Database =
+
 * link:NSS-Database[NSS Database]
 * link:Creating-NSS-Database[Creating NSS Database]
+
+= Certificates =
+
 * link:Listing-Certificates[Listing Certificates]
 * link:Exporting-Certificate[Exporting Certificate]
 * link:Importing-Certificate[Importing Certificate]
@@ -8,12 +12,16 @@
 * link:Modifying-Certificate[Modifying Certificate]
 * link:Decoding-Certificate[Decoding Certificate]
 * link:Deleting-Certificate[Deleting Certificate]
+
+= Keys =
+
 * link:Listing-Keys[Listing Keys]
 * link:Deleting-Key[Deleting Key]
 * link:Exporting-PKCS12-File[Exporting PKCS12 File]
 * link:Importing-PKCS12-File[Importing PKCS12 File]
-* link:Debugging-NSS[Debugging NSS]
 
 = See Also =
 
+* link:NSS-Tools[NSS Tools]
+* link:Debugging-NSS[Debugging NSS]
 * link:https://firefox-source-docs.mozilla.org/security/nss/legacy/reference/nss_environment_variables/index.html[NSS environment variables]
