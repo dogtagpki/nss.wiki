@@ -57,3 +57,11 @@ SECStatus PK11_GenerateRandomOnSlot(PK11SlotInfo *slot, unsigned char *data, int
                                               (CK_ULONG)len);
 }
 ----
+
+= PK11_SeedRandom() =
+
+----
+SECStatus PK11_SeedRandom(PK11SlotInfo *slot, unsigned char *data, int len) {
+    crv = PK11_GETTAB(slot)->C_SeedRandom(slot->session, data, (CK_ULONG)len);
+}
+----
