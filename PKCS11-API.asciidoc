@@ -1,3 +1,7 @@
+= Slots =
+
+See link:PKCS11-Slot-API[PKCS #11 Slot API].
+
 = Objects =
 
 ----
