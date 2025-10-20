@@ -1,0 +1,37 @@
+= NSS_Init() =
+
+----
+SECStatus NSS_Init(const char *configdir);
+----
+
+= NSS_Initialize() =
+
+----
+SECStatus NSS_Initialize(const char *configdir,
+                                const char *certPrefix, const char *keyPrefix,
+                                const char *secmodName, PRUint32 flags);
+----
+
+= NSS_InitContext() =
+
+----
+NSSInitContext *NSS_InitContext(const char *configdir,
+                                       const char *certPrefix, const char *keyPrefix,
+                                       const char *secmodName, NSSInitParameters *initParams, PRUint32 flags);
+----
+
+= NSS_InitWithMerge() =
+
+----
+SECStatus NSS_InitWithMerge(const char *configdir,
+                                   const char *certPrefix, const char *keyPrefix, const char *secmodName,
+                                   const char *updatedir, const char *updCertPrefix,
+                                   const char *updKeyPrefix, const char *updateID,
+                                   const char *updateName, PRUint32 flags);
+----
+
+= NSS_NoDB_Init() =
+
+----
+NSS_NoDB_Init(const char *configdir);
+----
