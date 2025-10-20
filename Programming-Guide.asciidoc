@@ -1,5 +1,6 @@
 = NSS API =
 
+* link:NSS-Initialization-API[NSS Initialization API]
 * link:Symbols[Symbols]
 * link:SECItem[SECItem]
 * link:PK11SlotInfo[PK11SlotInfo]
