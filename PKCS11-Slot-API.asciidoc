@@ -42,3 +42,18 @@ SECStatus PK11_InitToken(PK11SlotInfo *slot, PRBool loadCerts) {
     ...
 }
 ----
+
+= PK11_GenerateRandom() =
+
+----
+SECStatus PK11_GenerateRandom(unsigned char *data, int len) {
+    slot = PK11_GetBestSlot(CKM_FAKE_RANDOM, NULL);
+    rv = PK11_GenerateRandomOnSlot(slot, data, len);
+    return rv;
+}
+
+SECStatus PK11_GenerateRandomOnSlot(PK11SlotInfo *slot, unsigned char *data, int len) {
+    crv = PK11_GETTAB(slot)->C_GenerateRandom(slot->session, data,
+                                              (CK_ULONG)len);
+}
+----
