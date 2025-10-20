@@ -1,0 +1,44 @@
+= PK11_InitToken() =
+
+----
+SECStatus PK11_InitToken(PK11SlotInfo *slot, PRBool loadCerts) {
+    ....
+    if (!(slot->isInternal) && (slot->hasRandom)) {
+        ...
+        /* if this slot has a random number generater, use it to add entropy
+         * to the internal slot. */
+        PK11SlotInfo *int_slot = PK11_GetInternalSlot();
+
+        if (int_slot) {
+            ...
+            /* if this slot can issue random numbers, get some entropy from
+             * that random number generater and give it to our internal token.
+             */
+            ...
+            crv = PK11_GETTAB(slot)->C_GenerateRandom(slot->session, random_bytes, sizeof(random_bytes));
+            ...
+            if (crv == CKR_OK) {
+                ...
+                PK11_GETTAB(int_slot)
+                    ->C_SeedRandom(int_slot->session,
+                                   random_bytes, sizeof(random_bytes));
+                ...
+            }
+
+            /* Now return the favor and send entropy to the token's random
+             * number generater */
+            ...
+            crv = PK11_GETTAB(int_slot)->C_GenerateRandom(int_slot->session,
+                                                          random_bytes, sizeof(random_bytes));
+            ...
+            if (crv == CKR_OK) {
+                ...
+                crv = PK11_GETTAB(slot)->C_SeedRandom(slot->session,
+                                                      random_bytes, sizeof(random_bytes));
+                ...
+            }
+        }
+    }
+    ...
+}
+----
