@@ -2,6 +2,10 @@
 
 See link:PKCS11-Slot-API[PKCS #11 Slot API].
 
+= Authentication =
+
+See link:PKCS11-Authentication-API[PKCS #11 Authentication API].
+
 = Objects =
 
 ----
