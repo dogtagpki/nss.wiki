@@ -1,0 +1,5 @@
+= PK11_Authenticate() =
+
+----
+PK11_Authenticate(PK11SlotInfo *slot, PRBool loadCerts, void *wincx);
+----
