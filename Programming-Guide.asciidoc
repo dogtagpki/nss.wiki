@@ -5,6 +5,7 @@
 * link:Symbols[Symbols]
 * link:SECItem[SECItem]
 * link:PK11SlotInfo[PK11SlotInfo]
+* link:Database-Management-API[Database Management API]
 * link:Key-Management-API[Key Management API]
 * link:Certificate-Management-API[Certificate Management API]
 * link:SSL-API[SSL API]
