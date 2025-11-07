@@ -1,0 +1,20 @@
+= Creating New Database =
+
+----
+if (PL_strcmp(slotname, "internal") == 0)
+    slot = PK11_GetInternalKeySlot();
+else if (slotname != NULL)
+    slot = PK11_FindSlotByName(slotname);
+
+if (PK11_NeedUserInit(slot)) {
+    rv = PK11_InitPin(slot, ssopw, userpw);
+
+} else {
+    rv = SECU_ChangePW2(
+        slot,
+        oldPass,
+        newPass,
+        oldPwFile,
+        newPwFile);
+}
+----
